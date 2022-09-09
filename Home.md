@@ -2,6 +2,6 @@
 
 Every sprint, our Delivery Managers write up a short sprintnote to say what their team has been up that week and what's planned for the next. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
 
-Sprint 1 
-Sprint 2 
-Sprint 3 
+Outpost Sprint 1 
+Outpost Sprint 2 
+Outpost Sprint 3 
