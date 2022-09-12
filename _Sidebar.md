@@ -21,6 +21,8 @@
 
 - [Service management](Service-management)
 - [User management](User-management)
+- [Reporting](Reporting)
+- [Ofsted integration](Ofsted-integration)
 
 # For developers
 
@@ -30,5 +32,5 @@
 - [Outpost API Service](Outpost-API-service)
 - [Scout](Scout)
 - [Ofsted integration](Ofsted-integration)
-- [Reporting](Reporting)
+
 
