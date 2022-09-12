@@ -2,15 +2,18 @@
 
 # Outpost
 
-- **Background information**
-  - [History](Background-information#history)
-  - [Timeline](Background-information#timeline)
-  - [Slides, show and tells and talks](Background-information#slides-show-and-tells-and-talks)
-  - [People](Background-information#people)
-- **The Future**
-  - [Milestones](Milestones)
-- [Sprintnotes](Sprintnotes)
-- **[Concepts](concepts)**
+## Background information
+- [History](Background-information#history)
+- [Timeline](Background-information#timeline)
+- [Slides, show and tells and talks](Background-information#slides-show-and-tells-and-talks)
+- [People](Background-information#people)
+
+## **The Future**
+- [Milestones](Milestones)
+
+## [Sprintnotes](Sprintnotes)
+
+## [Concepts](concepts)
   - [Teams and Directories](Teams-and-Directories)
   - [Decoupled data](Decoupled-data)
   - [Open referral UK](Open-referral-UK)
