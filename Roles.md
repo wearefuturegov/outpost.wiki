@@ -6,6 +6,6 @@ In order to add or edit information users need to be registered, however the [Ou
 
 # 2. Community users
 
-Also known as [organisations](Managing-organisations).
+Also known as [organisations](Organisation-management).
 
 # 3. Administrators
