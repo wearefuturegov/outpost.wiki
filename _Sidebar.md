@@ -22,6 +22,7 @@
 
 - [Service management](Service-management)
 - [User management](User-management)
+- [User roles](Roles)
 - [Organisation management](Organisation-management)
 - [Reporting](Reporting)
 - [Ofsted integration](Ofsted-integration)
