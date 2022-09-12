@@ -1,2 +1,2 @@
 - [Teams and Directories](Teams-and-Directories)
-- [Decoupled data](/Decoupled-data)
+- [Decoupled data](Decoupled-data)
