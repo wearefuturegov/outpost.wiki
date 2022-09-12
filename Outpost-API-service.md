@@ -14,7 +14,7 @@ ENV VAR | Value | Description | Service
 -- | -- | -- | --
 `DB_URI` | `mongodb+srv://<USERNAME>:<PASSWORD>@<INSTANCE>/<USERNAME>?retryWrites=true&w=majority` | Provided by Atlas MongoDB Atlas | MongoDB
   |   |   |  
-`GOOGLE_API_KEY` |   | used for geocoding from location= parameters. Needs the geocoding API enabled. | See [Google maps](#Google maps) |   |   |  
+`GOOGLE_API_KEY` |   | used for geocoding from location= parameters. Needs the geocoding API enabled. | See [Google maps](#Google-maps) |   |   |  
 
 
 <p>No restrictions |</p>
