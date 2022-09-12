@@ -1,23 +1,19 @@
-# Home 
+- [Home](Home)
 
-- [What is Outpost?](Home#what-is-outpost)
-- [Screenshots](Home#screenshots)
-- [TLDR;](Home#tldr)
-- [Sprintnotes](Home#sprintnotes)
+# Outpost
 
-# Background information
+## Background information
 
 - [History](Background-information#history)
 - [Timeline](Background-information#timeline)
 - [Slides, show and tells and talks](Background-information#slides-show-and-tells-and-talks)
 - [People](Background-information#people)
-- [Decoupled service directory](Background-information#decoupled-service-directory)
 
-# The Future
+## The Future
 
-- [Milestones][Milestones]
+- [Milestones](Milestones)
 
-# Concepts
+## Concepts
 
 - [Teams and Directories](Teams-and-Directories)
 - [Decoupled data](Decoupled-data)
@@ -25,14 +21,15 @@
 
 See [concepts](concepts) for more information
 
+# For non developers
+
+- [Concepts](concepts)
+- [Outpost architecture](Outpost-architecture)
+
 # For developers
 
-- [Technical architecture](Technical-architecture)
-
-
-# For administrators
-
-- ...
+- [Concepts](concepts)
+- [Outpost architecture](Outpost-architecture)
 
 
 # Sprint notes
