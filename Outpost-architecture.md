@@ -1,10 +1,15 @@
+![image](https://user-images.githubusercontent.com/649148/189711964-af56031d-d413-45db-b5a8-e2d39f945015.png)
+
+
+# Introduction to the Outpost platform architecture
+
 Outpost is currently made up of two *core* applications. 
 
 A typical ‘Outpost’ install consists of [outpost](https://github.com/wearefuturegov/outpost) and the [outpost API](https://github.com/wearefuturegov/outpost-api-service).
 
 Optional applications exist which allow you to display or add to the data kept in outpost, "scouts". 
 
-**Public facing, no authentication **
+**Public facing, no authentication**
 - [Scout](https://github.com/wearefuturegov/scout-x)
 - [Find a childminder](https://github.com/wearefuturegov/find-a-childminder)
 
@@ -12,7 +17,13 @@ Optional applications exist which allow you to display or add to the data kept i
 - [Tell us who you employ](https://github.com/wearefuturegov/tell-us-who-you-employ)
 
 
-![image](https://user-images.githubusercontent.com/649148/189711964-af56031d-d413-45db-b5a8-e2d39f945015.png)
+# The Outpost Platform
+
+- [Outpost application](Outpost-application)
+- [Outpost API Service](Outpost-API-service)
+- [Scout](Scout)
+- [Ofsted integration](Ofsted-integration)
+- [Reporting](Reporting)
 
 
 # Outpost
