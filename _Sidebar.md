@@ -36,5 +36,6 @@
 - [Outpost API Service](Outpost-API-service)
 - [Scout](Scout)
 - [Ofsted integration](Ofsted-integration)
+- [Emails](Emails)
 
 
