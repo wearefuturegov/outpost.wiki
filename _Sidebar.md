@@ -8,10 +8,9 @@
 
 ## **The Future**
 - [Milestones](Milestones)
+- [Sprintnotes](Sprintnotes)
 
-## [Sprintnotes](Sprintnotes)
-
-## [Concepts](concepts)
+## Concepts
   - [Teams and Directories](Teams-and-Directories)
   - [Decoupled data](Decoupled-data)
   - [Open referral UK](Open-referral-UK)
