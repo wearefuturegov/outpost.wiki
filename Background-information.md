@@ -2,3 +2,15 @@ Originally developed in 2019, Outpost is a decoupled service directory built to 
 
 
 
+![flier - FINAL](https://user-images.githubusercontent.com/649148/189694748-65c3bb66-5b7c-4992-af81-ac03d66e06df.png)
+
+
+# Who
+
+# What
+
+# Why
+
+# Where
+
+# How
