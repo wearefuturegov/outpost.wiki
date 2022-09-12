@@ -1,14 +1,17 @@
 ![outpost](https://user-images.githubusercontent.com/649148/189694106-42193b8f-5101-40cb-8f28-80fd9c9b0bb4.png)
 
----
+# Table of contents
+
+- [What is Outpost?](#what-is-outpost)
+- [Screenshots](#screenshots)
+- [TLDR;](#tldr)
+- [Sprintnotes](#sprintnotes)
 
 # What is Outpost?
 
 Originally developed in 2019, Outpost is a decoupled service directory built to manage service information. It is part of a wider "Outpost Platform", the goal of which is to create a network of open source applications that are simple, quick and affordable to create to meet the needs of staff, residents and communities. 
 
 [Read more](Background-information)
-
-![flier - FINAL](https://user-images.githubusercontent.com/649148/189694748-65c3bb66-5b7c-4992-af81-ac03d66e06df.png)
 
 
 
@@ -21,7 +24,7 @@ Originally developed in 2019, Outpost is a decoupled service directory built to 
 
 
 
-## TLDR;
+# TLDR;
 
 ### Why?
 
@@ -33,7 +36,7 @@ Free, open source, community driven. Easily available for anyone to use or try o
 
 See [Background information](Background-information)
 
-## Sprintnotes 
+# Sprintnotes 
 
 Every sprint, the Outpost team write up a short sprintnote to say what they have been up that sprint. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
 
