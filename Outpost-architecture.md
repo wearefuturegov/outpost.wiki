@@ -1,5 +1,3 @@
-# Introduction to the Outpost platform architecture
-
 Outpost is currently made up of two *core* applications. 
 
 A typical ‘Outpost’ install consists of [outpost](https://github.com/wearefuturegov/outpost) and the [outpost API](https://github.com/wearefuturegov/outpost-api-service).
