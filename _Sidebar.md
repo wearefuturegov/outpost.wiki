@@ -1,6 +1,4 @@
-- [Home](Home)
-
-# Outpost
+# [Outpost](Home)
 
 ## Background information
 - [History](Background-information#history)
