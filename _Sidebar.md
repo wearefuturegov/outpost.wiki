@@ -15,7 +15,10 @@
 
 # Concepts
 
-See [concepts](concepts)
+- [Teams and Directories](Teams-and-Directories)
+- [Decoupled data](Decoupled-data)  
+
+See [concepts](concepts) for more information
 
 # Sprint notes
 
