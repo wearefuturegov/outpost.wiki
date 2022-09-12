@@ -1,3 +1,10 @@
+# Table of contents
+
+- [Timeline](#timeline)
+- [Slides, show and tells and talks](#slides-show-and-tells-and-talks)
+- [People](#people)
+- [Decoupled service directory](#decoupled-service-directory)
+
 Outpost was originally developed by FutureGov, now [TPXImpact](https://tpximpact.com/) in 2019 while working with the Buckinghamshire Family Information Service. We wanted to fix the problem "councils hold lots of the same data".
 
 Outpost is a [decoupled service directory](#decoupled-service-directory) with a view to deploy to other councils, organisations and individuals. It aims to solve the problem of having duplicate data with future plans to create a decentralised network of service data reducing the need to maintain multiple directories and content management systems. 
