@@ -13,6 +13,10 @@
 - [People](Background-information#people)
 - [Decoupled service directory](Background-information#decoupled-service-directory)
 
+# The Future
+
+- [Milestones][Milestones]
+
 # Concepts
 
 - [Teams and Directories](Teams-and-Directories)
@@ -20,6 +24,16 @@
 - [Open referral UK](Open-referral-UK)
 
 See [concepts](concepts) for more information
+
+# For developers
+
+- [Technical architecture](Technical-architecture)
+
+
+# For administrators
+
+- ...
+
 
 # Sprint notes
 
