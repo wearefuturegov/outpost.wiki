@@ -5,6 +5,7 @@
 - [Timeline](Background-information#timeline)
 - [Slides, show and tells and talks](Background-information#slides-show-and-tells-and-talks)
 - [People](Background-information#people)
+- [Design](Design)
 
 ## **The Future**
 - [Milestones](Milestones)
