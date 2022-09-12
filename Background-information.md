@@ -1,9 +1,12 @@
 # Table of contents
 
+- [History](#history)
 - [Timeline](#timeline)
 - [Slides, show and tells and talks](#slides-show-and-tells-and-talks)
 - [People](#people)
 - [Decoupled service directory](#decoupled-service-directory)
+
+# History
 
 Outpost was originally developed by FutureGov, now [TPXImpact](https://tpximpact.com/) in 2019 while working with the Buckinghamshire Family Information Service. We wanted to fix the problem "councils hold lots of the same data".
 
