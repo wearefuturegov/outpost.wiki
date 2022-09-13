@@ -30,7 +30,7 @@ See [Background information](Background-information)
 
 Every sprint, the Outpost team write up a short sprintnote to say what they have been up that sprint. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
 
-[See all our sprint notes](Sprint-notes)
+[See all our sprint notes](Sprintnotes)
 
 
 
