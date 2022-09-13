@@ -30,6 +30,7 @@
 
 # For developers
 
+- [Getting started](Getting-started)
 - [Concepts](concepts)
 - [Outpost architecture](Outpost-architecture)
 - [Outpost application](Outpost-application)
