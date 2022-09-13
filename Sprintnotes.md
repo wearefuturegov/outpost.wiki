@@ -11,6 +11,8 @@ Every sprint, we write up a short sprintnote to say what their team has been up 
 
 ## Outpost Sprint 1
 
+_4 August 22 - 17 August 22_
+
 ### This sprint
 
 ### Next sprint
