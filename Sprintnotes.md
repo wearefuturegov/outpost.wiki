@@ -4,10 +4,10 @@ Every sprint, our Delivery Managers write up a short sprintnote to say what thei
 - [Outpost Sprint 2](#outpost-sprint-2)
 - [Outpost Sprint 3](#outpost-sprint-3)
 - [Outpost Sprint 4](#outpost-sprint-4)
-- [Outpost Sprint 4](#outpost-sprint-5)
-- [Outpost Sprint 4](#outpost-sprint-6)
-- [Outpost Sprint 4](#outpost-sprint-7)
-- [Outpost Sprint 4](#outpost-sprint-8)
+- [Outpost Sprint 5](#outpost-sprint-5)
+- [Outpost Sprint 6](#outpost-sprint-6)
+- [Outpost Sprint 7](#outpost-sprint-7)
+- [Outpost Sprint 8](#outpost-sprint-8)
 
 ## Outpost Sprint 1
 
