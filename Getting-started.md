@@ -12,3 +12,5 @@ git clone git@github.com:wearefuturegov/scout-x.git
 * Install rbenv `brew install rbenv`
 * Install postgresql `brew install postgresql`
 * `brew install --cask postico`
+
+If your using oh-my-zsh the [postgres plugin](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/postgres) is very handy.
