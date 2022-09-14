@@ -24,7 +24,7 @@ We also reviewed our current support and maintenance model. We determined while 
 
 _17 August - 7 September_
 
-This was challenging sprint. We have a very small team of one front-end dev and one back-end developer. Our back-end developer took some well needed holiday. And then there was some sickness. 
+This was challenging sprint. We have a very small team of one front-end dev and one back-end developer. Our back-end developer took some well needed holiday. And then there was some sickness and more holiday thrown into the mix.  
 
 We decided to extend the sprint to three weeks to attempt to get a bit more done with a limited team. 
 
