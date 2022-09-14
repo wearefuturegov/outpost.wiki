@@ -25,7 +25,7 @@ With the [Outpost API](Outpost-API-service) you can then build tools access all 
 * Visualisations of links between services using tags, categories and locations
 * AR applications placing services with location information onto a virtual map
 
-You can also build admin applications using [Outpost oAuth](Outpost-oAuth) this enables you do do things such as reporting tools or add more data on top of the service information. [Eventually](Milestones)we hope to have example applications and 1-click install processes to reduce time and costs.
+You can also build admin applications using [Outpost oAuth](Outpost-oAuth) this enables you do do things such as reporting tools or add more data on top of the service information. [Eventually](Milestones) we hope to have example applications and 1-click install processes to reduce time and costs.
 * Reporting application
 * Team Intranet
 * CRM solutions
