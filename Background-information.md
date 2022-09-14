@@ -25,7 +25,7 @@ It also connects to Ofsted for registered childcare providers.
     While the original Outpost project was underway with Buckinghamshire, FutureGov had developed another two directories with different teams within Buckinghamshire. One was known as the coronavirus directory and another was the Buckinghamshire Online Directory. 
     
     We were asked to add the second team onto Outpost and as such came up with the [teams/directories concept](Teams-Directories).
-- **2022 July** - TPXImpact begin work to make the Outpost platform more reusable
+- **2022 July** - TPXImpact begin work to make the Outpost platform more reusable. Working with Royal Borough of Greenwich and DLUHC. 
 
 # Slides, show and tells and talks
 
