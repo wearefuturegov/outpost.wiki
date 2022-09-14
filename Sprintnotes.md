@@ -26,9 +26,9 @@ _17 August - 7 September_
 
 This was challenging sprint. We have a very small team of one front-end dev and one back-end developer. Our back-end developer took some well needed holiday. And then there was some sickness. 
 
-We decided to extend the sprint to three weeks to attempt to get a bit more done. 
+We decided to extend the sprint to three weeks to attempt to get a bit more done with a limited team. 
 
-With a limited team we investigate the migration process that would be required to move an existing directory service to Outpost. 
+We focused our efforts on understanding migration process that would be required to move an existing directory service to Outpost as this will be useful starting point for any local authority wanting to use Outpost. 
 
 ## Outpost Sprint 3
 
