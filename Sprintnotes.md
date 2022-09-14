@@ -22,7 +22,7 @@ We also reviewed our current support and maintenance model. We determined while 
 
 ## Outpost Sprint 2  
 
-_17 August - 7 September
+_17 August - 7 September_
 
 This was challenging sprint. We have a very small team of one front-end dev and one back-end developer. Our back-end developer took some well needed holiday. And then there was some sickness. 
 
@@ -31,6 +31,8 @@ We decided to extend the sprint to three weeks to attempt to get a bit more done
 With a limited team we investigate the migration process that would be required to move an existing directory service to Outpost. 
 
 ## Outpost Sprint 3
+
+_7 September - 21 September_
 
 With our back-end developer on leave, we prioritised the design system. With the help of a product designer from the Royal Borough of Greenwich team we. 
 
