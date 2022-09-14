@@ -13,50 +13,46 @@ Every sprint, we write up a short sprintnote to say what their team has been up 
 
 _4 August 22 - 17 August 22_
 
-### This sprint
+Sprint one was all about getting things setup and clearing pull requests leftover from other projects. There were also a couple of key spikes in this sprint to: 
 
-### Next sprint
+* investigate how to consolidate the API
+* investigate the best way to architect Outpost to allow for easier upgrades 
 
-## Outpost Sprint 2
+We also reviewed our current support and maintenance model. We determined while there are only a limited number of Outpost/Scout instances that our current model works, but it would need to be revisited when we reach six Outpost instances. 
 
-### This sprint
+## Outpost Sprint 2  
 
-### Next sprint
+_17 August - 7 September
+
+This was challenging sprint. We have a very small team of one front-end dev and one back-end developer. Our back-end developer took some well needed holiday. And then there was some sickness. 
+
+We decided to extend the sprint to three weeks to attempt to get a bit more done. 
+
+With a limited team we investigate the migration process that would be required to move an existing directory service to Outpost. 
 
 ## Outpost Sprint 3
 
-### This sprint
+With our back-end developer on leave, we prioritised the design system. With the help of a product designer from the Royal Borough of Greenwich team we. 
 
-### Next sprint
+We also created this github wiki, not just a place to share these sprintnotes, but as a place to share all documentation, guidance and thinking as we make Outpost easier to reuse. 
 
 ## Outpost Sprint 4
 
-### This sprint
-
-### Next sprint
+--
 
 ## Outpost Sprint 5
-
-### This sprint
-
-### Next sprint
+--
 
 ## Outpost Sprint 6
 
-### This sprint
-
-### Next sprint
+--
 
 ## Outpost Sprint 7
 
-### This sprint
-
-### Next sprint
+---
 
 ## Outpost Sprint 8
 
-### This sprint
-
-### Next sprint
+--
 
 
