@@ -1,3 +1,4 @@
+- Example applications and 1-click install processes for other applications in the platform
 - Outpost no longer duplicates data if areas overlap
 - Outpost is reusable and easily setup by developers
 - Outpost is reusable and easily setup with developer input
