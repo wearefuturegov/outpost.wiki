@@ -34,7 +34,7 @@ We focused our efforts on understanding migration process that would be required
 
 _7 September - 21 September_
 
-With our back-end developer on leave, we prioritised the design system. With the help of a product designer from the Royal Borough of Greenwich team we. 
+With our back-end developer on leave, we prioritised the design system. With the help of a product designer from the Royal Borough of Greenwich team we set to work on the design system.  
 
 We also created this github wiki, not just a place to share these sprintnotes, but as a place to share all documentation, guidance and thinking as we make Outpost easier to reuse. 
 
