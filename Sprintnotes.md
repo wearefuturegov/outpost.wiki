@@ -20,6 +20,7 @@ Sprint one was all about getting things setup and clearing pull requests leftove
 * Added a suite of tools to help with data imports when setting up a new instance of Outpost. This included import scripts, documentation and template spreadsheets ready to fill in with data to import
 * Improved validations to minimise bad data getting into the system via forms and data imports
 * Removed hard-coded references to any single instances of Outpost, to prepare for further white-labelling work
+* Removed support for preset taxonomies in Scout, meaning we no longer need to rebuild the app every time a taxonomy changes in Outpost and taxonomies are now always in sync between Scout and Outpost
 
 There were also a couple of key spikes in this sprint to: 
 
