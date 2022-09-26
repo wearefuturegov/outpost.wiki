@@ -13,9 +13,17 @@ Every sprint, we write up a short sprintnote to say what their team has been up 
 
 _4 August 22 - 17 August 22_
 
-Sprint one was all about getting things setup and clearing pull requests leftover from other projects. There were also a couple of key spikes in this sprint to: 
+Sprint one was all about getting things setup and clearing pull requests leftover from other projects. The work included:
 
-* investigate how to consolidate the API
+* Bug fixes
+* Security updates
+* Added a suite of tools to help with data imports when setting up a new instance of Outpost. This included import scripts, documentation and template spreadsheets ready to fill in with data to import
+* Improved validations to minimise bad data getting into the system via forms and data imports
+* Removed hard-coded references to any single instances of Outpost, to prepare for further white-labelling work
+
+There were also a couple of key spikes in this sprint to: 
+
+* investigate how to consolidate the APIs
 * investigate the best way to architect Outpost to allow for easier upgrades 
 
 We also reviewed our current support and maintenance model. We determined while there are only a limited number of Outpost/Scout instances that our current model works, but it would need to be revisited when we reach six Outpost instances. 
