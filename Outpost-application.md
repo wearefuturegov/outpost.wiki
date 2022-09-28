@@ -119,17 +119,19 @@ Pushes the `production` branch to the heroku production branch `master`
 - `outpost_dev`
     - location type: region - `europe-west2` (london)
     - storage classe: `standard`
-    - access to objects - leave public, access control is uniform
+    - access to objects - "Enforce public access prevention on this bucket" unchecked, access control is uniform
     - protect object data: none    
 2. Create credentials in APIs and services > + create credentials > service account
 - `outpost-dev`
     - description: `Service account for access to activestorage bucket on development account`
+- Grant this service account access to the project
+    - skip
 - Grant users access to this service account
     - skip
 3. Download credentials
 - Go into IAM and admin > Service Accounts and find the one you just created, select `keys` at the top
 - Click Add Key > key type JSON
-- Store the details in 1password
+- Store the details in 1password `TPX outpost google storage credentials - DEV`
 - Add them to the project
 4. add service account to bucket
 - go to your bucket
