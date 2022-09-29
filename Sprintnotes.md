@@ -31,7 +31,7 @@ _17 August - 7 September_
 This was challenging sprint. We decided to extend the sprint to three weeks to attempt to get a bit more done with a limited team. 
 
 * a bug fix and some UI improvements for users marked for deletion in Outpost
-* Show the number of search results returned n scout
+* Show the number of search results returned in scout
 * The beginnings of some of the Outpost Design System work
 * Conversations around the design system and what we will need in relation to whitelabeling, there is a task around the custom 'apps' links that are a feature in Outpost
 
