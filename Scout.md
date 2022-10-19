@@ -186,7 +186,7 @@ Preset taxonomies has now been deprecated.
 
 Don’t forget to make the staging and dev ones - never use the wrong ones in the wrong environment.
 
-- `scout_maps_prod`, `scout_maps_dev`, `scout_maps_staging`
+- `scout_maps_prod`, `scout_maps_dev`, `scout_maps_staging` (you may already have these created)
     - AKA
     - APIs:
         - Maps JavaScript API
