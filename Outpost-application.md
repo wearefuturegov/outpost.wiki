@@ -166,7 +166,7 @@ Don’t forget to make the staging and dev ones - never use the wrong ones in th
         - Geocode API
     - Restrictions:
         - None
-- `outpost_maps_prod`, `outpost_maps_dev`, `outpost_maps_staging`,  (you may already have these created)
+- `outpost_maps_prod`, `outpost_maps_dev`, `outpost_maps_staging`, 
     - AKA `GOOGLE_CLIENT_KEY`
     - APIs:
         - Maps JavaScript API
