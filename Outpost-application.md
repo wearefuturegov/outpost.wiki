@@ -160,13 +160,13 @@ GCP_CLIENT_X509_CERT_URL=""
 Don’t forget to make the staging and dev ones - never use the wrong ones in the wrong environment.
 
 
-- `outpost_geocode_prod`, `outpost_geocode_dev`, `outpost_geocode_staging`
+- `outpost_geocode_prod`, `outpost_geocode_dev`, `outpost_geocode_staging` 
     - AKA `GOOGLE_API_KEY`
     - APIs:
         - Geocode API
     - Restrictions:
         - None
-- `outpost_maps_prod`, `outpost_maps_dev`, `outpost_maps_staging`,
+- `outpost_maps_prod`, `outpost_maps_dev`, `outpost_maps_staging`,  (you may already have these created)
     - AKA `GOOGLE_CLIENT_KEY`
     - APIs:
         - Maps JavaScript API
