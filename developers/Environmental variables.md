@@ -58,4 +58,4 @@ Some I haven’t included as they are set by Heroku or the resources automatical
 ### More info
 
 `FEEDBACK_FORM_URL`
-![outpost-feedback-banner.png](assets//outpost-feedback-banner.png)
+![outpost-feedback-banner.png](assets/outpost-feedback-banner.png)

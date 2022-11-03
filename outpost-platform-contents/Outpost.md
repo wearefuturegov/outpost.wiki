@@ -1,6 +1,6 @@
-![logo-outpost-main.png](assets//logo-outpost-main.png)
+![logo-outpost-main.png](assets/logo-outpost-main.png)
 
-![examples](assets//screenshots.jpg)
+![examples](assets/screenshots.jpg)
 
 You can read more about the background of outpost in the [[Background information]] section.
 

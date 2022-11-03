@@ -1,1 +1,1 @@
-![outpost-users.png](assets//outpost-users.png)
+![outpost-users.png](assets/outpost-users.png)

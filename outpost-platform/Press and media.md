@@ -6,16 +6,16 @@
 
 ### Outpost
 
-![logo-outpost-main.png](assets//logo-outpost-main.png)
-![logo-outpost-white.png](assets//logo-outpost-white.png)
+![logo-outpost-main.png](assets/logo-outpost-main.png)
+![logo-outpost-white.png](assets/logo-outpost-white.png)
 
 ### Scout
 
-![logo-scout-main.png](assets//logo-scout-main.png)
-![logo-scout-white.png](assets//logo-scout-white.png)
+![logo-scout-main.png](assets/logo-scout-main.png)
+![logo-scout-white.png](assets/logo-scout-white.png)
 
 ## Flier
 
-You can download a copy of our flier [here](assets//flier.pdf).
+You can download a copy of our flier [here](assets/flier.pdf).
 
-![flier.png](assets//flier.png)
+![flier.png](assets/flier.png)

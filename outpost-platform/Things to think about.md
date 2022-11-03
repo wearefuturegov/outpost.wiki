@@ -8,4 +8,4 @@
 
 Service and service directory have different meanings, try running this exercise internally and externally and create a shared definition.
 
-![define-service-and-service-directory.png](assets//define-service-and-service-directory.png)
+![define-service-and-service-directory.png](assets/define-service-and-service-directory.png)

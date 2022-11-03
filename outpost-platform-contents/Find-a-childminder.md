@@ -1,4 +1,4 @@
-![find-a-child-minder.png](assets//find-a-child-minder.png)
+![find-a-child-minder.png](assets/find-a-child-minder.png)
 
 You can read more about the origins of the find a childminder application in the [[Background information]] section. Its an example or [[What can you do with the Outpost platform]]
 

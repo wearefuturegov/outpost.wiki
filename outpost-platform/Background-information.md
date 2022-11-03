@@ -12,7 +12,7 @@ Often people start off asking for a new app or website, but the real problem is 
 
 A side effect of trying to solve for these deeper problems is that we often need to invent new, 21st century tools that don’t exist yet, and that’s what Outpost has become.
 
-![councils-hold-lots-of-data.png](assets//councils-hold-lots-of-data.png)
+![councils-hold-lots-of-data.png](assets/councils-hold-lots-of-data.png)
 
 The deeper problem here is that **councils hold lots of data**. Councils hold lots of data about community services.
 
@@ -20,12 +20,12 @@ Most people will be familar with this. GP surgeries, children and family centres
 
 We hold this stuff for lots of reasons, often to _signpost residents to when they come to us for help but their needs aren’t quite high enough for us to be able to offer them direct support_.
 
-![councils-hold-lots-of-the-same-data.png](assets//councils-hold-lots-of-the-same-data.png)
+![councils-hold-lots-of-the-same-data.png](assets/councils-hold-lots-of-the-same-data.png)
 But because our organisations are structured in certain ways, we end up holding lots of the same data in different parts of the organisation.
 
 Here are some distinct datasets we have found through our work. The total number is probably two or three times this. There is a **high level of duplication between these datasets**.
 
-![data-duplication.png](assets//data-duplication.png)
+![data-duplication.png](assets/data-duplication.png)
 
 We wanted to build a new model for service directories that can fix this problem. Central to this approach is the idea of open data standards.
 
@@ -46,7 +46,7 @@ That last one sounds pretty abstract, but imagine people who live on the boundar
 
 We’ve been building service directories and similar things for years, and we’ve had several attempts at solving this problem. All that research and co-design done in different places in the UK has gone into this model.
 
-![the-outpost-model.png](assets//the-outpost-model.png)
+![the-outpost-model.png](assets/the-outpost-model.png)
 
 The Outpost Model revolved around one central data source, published in many places.
 
@@ -67,7 +67,7 @@ There’s more to the model:
 
 ## What it isn't
 
-![what-it-isnt.png](assets//what-it-isnt.png)
+![what-it-isnt.png](assets/what-it-isnt.png)
 
 However, despite all the above it isn’t one app to fix everything. It is a platform, an ecosystem.
 
@@ -93,8 +93,8 @@ The more people get involved, the more we can [build a community](https://github
 
 - **2021 June - FutureGov worked with Buckinghamshire Adult Social Care team to add additional team into Bucks Outpost (Bucks ASC or BOD)**
   While the original Outpost project was underway with Buckinghamshire, FutureGov had developed another two directories with different teams within Buckinghamshire. One was known as the coronavirus directory and another was the Buckinghamshire Online Directory.
-  We were asked to add the second team onto Outpost and as such came up with the [[Teams and directories|teams and directories concept]]
+  We were asked to add the second team onto Outpost and as such came up with the [[Teams and directories]] concept
 - **2022 July- TPXImpact begin work to make the Outpost platform more reusable. Working with Royal Borough of Greenwich and DLUHC**
   You can [read more about our progress here](https://www.royalgreenwich.gov.uk/blog/digital/post/117/join-us-on-a-mission-to-build-a-reusable-open-source-community-directory-product-for-local-gov).
 
-![flier - FINAL](assets//flier.png)
+![flier - FINAL](assets/flier.png)

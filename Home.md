@@ -69,8 +69,8 @@ Take a look at the [[Open referral UK]] section for more information on Open Ref
 Initial costs will be low but these will grow depending on how many users, applications within the Outpost Platform and your technical architecture. You can read more about [[costs]] here.
 
 **How secure is the Outpost Platform?**  
-Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[security here|security]].
-
+Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[Security]] here.
+|
 **How easy is it to switch to Outpost?**  
 We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our guide to data migration [[Things to think about]] to be as helpful as possible.
 
