@@ -1,4 +1,7 @@
+<div style="width: 300px">
 ![Outpost Platform](assets/outpost-platform.png)
+</div>
+
 
 
 ## What is the Outpost Platform\*?
