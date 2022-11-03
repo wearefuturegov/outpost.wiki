@@ -11,7 +11,7 @@ Currently the platform contains:
 
 - [[Outpost]] - a service management system ([repo](https://github.com/wearefuturegov/outpost))
 - [[Outpost-API-service]] - a publicly accessible API using the [Open Referral UK standard](https://openreferraluk.org/) ([repo](https://github.com/wearefuturegov/outpost-api-service))
-- [[outpost-platform-contents/Scout]] - a quick start service directory to get you up and going quickly ([repo](https://github.com/wearefuturegov/scout-x))
+- [[Scout]] - a quick start service directory to get you up and going quickly ([repo](https://github.com/wearefuturegov/scout-x))
 - [[Ofsted feed client]] - to enable Outpost services to sync with the Ofsted feed ([repo](https://github.com/wearefuturegov/ofsted-feed))
 - [[Find-a-childminder]] - [demonstration](https://find-a-childminder.netlify.app/) of the sorts of targeted sites that can be created using the Outpost Platform ([repo](https://github.com/wearefuturegov/find-a-childminder)) 
 
@@ -87,6 +87,10 @@ You can keep up to date with the current progress through the [Outpost repositor
 Every sprint, the Outpost team write up a short sprintnote detailing what we have been up to in that sprint. It's part of our plan to work in the open to and it helps keep everyone informed about progress and what we're learning as we go.
 [[Sprintnotes|You can see our sprintnotes here]]
 
+
+
+[[Scout|test]]
+[[test2|Scout]]
 
 
 ![[flier.png]]

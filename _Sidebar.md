@@ -21,9 +21,9 @@
 **Outpost Contents**
 - [[Outpost]]
 - [[Outpost-API-service]]
-- [[outpost-platform-contents/Scout]]
+- [[Scout]]
 - [[Ofsted feed client]]
-- [[/outpost-platform-contents/Find-a-childminder]]
+- [[Find-a-childminder]]
 
 **Outpost**
 - [[Custom fields]]
