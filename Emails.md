@@ -1,1 +1,0 @@
-We use GOV.UK Notify to send emails

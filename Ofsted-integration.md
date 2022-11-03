@@ -1,1 +1,0 @@
-This is a serverless application that parses the ofsted feed and is consumed by Outpost.

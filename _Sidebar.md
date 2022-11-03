@@ -1,42 +1,65 @@
-## Outpost
-- [Home](Home)
-- [History](Background-information#history)
-- [Timeline](Background-information#timeline)
-- [Slides, show and tells and talks](Background-information#slides-show-and-tells-and-talks)
-- [People](Background-information#people)
-- [Design](Design)
-- [Costs](Costs)
 
-## **The Future**
-- [Milestones](Milestones)
-- [Sprintnotes](Sprintnotes)
+**Outpost Platform**
+- [[Home]]
+- [[Background-information|Background information]] 
+- [[Press and media]] 
+- [[Team]]
+- [[Sprintnotes]]
+- [[What can you do with the Outpost platform]]
+- [[Things to think about]]
+- [[Open referral UK]]
+- [[Decoupling data]]
+- [[Reporting]]
+- [[Costs]]
+- [[Milestones]]
+- [[Security]]
+- [[Outpost platform architecture]]
+- [[Data sharing]]
+- [[Outpost design system]]
+- [[Outpost tools]]
 
-## Concepts
-- [Teams and Directories](Teams-and-Directories)
-- [Decoupled data](Decoupled-data)
-- [Open referral UK](Open-referral-UK)
-- [Outpost oAuth](Outpost-oAuth)
-- [Roles](Roles)
-- [View more](concepts)
+**Outpost Contents**
+- [[Outpost]]
+- [[Outpost-API-service]]
+- [[outpost-platform-contents/Scout]]
+- [[Ofsted feed client]]
+- [[/outpost-platform-contents/Find-a-childminder]]
 
-# Using outpost
+**Outpost**
+- [[Custom fields]]
+- [[Importing data]]
+- [[Locations]]
+- [[Organisations]]
+- [[Outpost oAuth]]
+- [[Taxonomies]]
+- [[Teams-and-Directories]]
+- [[User roles]]
+- [[Users]]
+- [[Activity]]
+- [[Labels]]
+- [[Feedback]]
+- [[Ofsted integration]]
+- [[Services]]
 
-- [Service management](Service-management)
-- [User management](User-management)
-- [User roles](Roles)
-- [Organisation management](Organisation-management)
-- [Reporting](Reporting)
-- [Ofsted integration](Ofsted-integration)
+**Developers**
+- [[Outpost platform architecture]]
+- [[Getting-started]]
+- [[Configure ActiveStorage]]
+- [[Emails]]
+- [[Troubleshooting]]
+- [[Maps]]
+- [[Environmental variables]]
+- [[Customising Outpost]]
+- [[Deploying Outpost]]
+- [[Crons]]
+- [[Testing]]
+- [[Administrative tasks]]
+- [[OAuth provider]]
+- [[Seeding the data]]
 
-# For developers
 
-- [Getting started](Getting-started)
-- [Concepts](concepts)
-- [Outpost architecture](Outpost-architecture)
-- [Outpost application](Outpost-application)
-- [Outpost API Service](Outpost-API-service)
-- [Scout](Scout)
-- [Ofsted integration](Ofsted-integration)
-- [Emails](Emails)
+
+
+
 
 

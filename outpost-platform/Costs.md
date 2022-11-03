@@ -1,0 +1,1 @@
+Initial costs will be low but these will grow depending on how many users, applications within the Outpost Platform and your technical architecture.
