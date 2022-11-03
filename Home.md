@@ -28,27 +28,27 @@ Currently the platform contains:
 
 The wiki is divided into the following sections.
 
-**Outpost Platform**
+**Outpost Platform**  
 This section talks about the Outpost Platform as a whole, the past, present and future. It also outlines our thinking around certain things and why it is the way it is.
 
-**Outpost Contents**
+**Outpost Contents**  
 Go here to find out about current members of the Outpost Platform Family and where to get more information on each one indivisually
 
-**Outpost**
+**Outpost**  
 This section covers Outpost, the service management system. It acts as a user guide to using Outpost.
 
-**Developers**
+**Developers**  
 Technical information around the code and deployment guides.
 
 ## FAQ
 
-**I'm a developer looking to get started with Outpost?**
+**I'm a developer looking to get started with Outpost?**  
 You have an entire section dedicated to development. We would also recommend reading the **concepts** section as well as the **outpost** sections as well as they contain some things that may not be covered on the technical side,
 
-**Is there a demo?**
+**Is there a demo?**  
 We hope to produce a series of video tours but You're welcome to try out the applications yourself using the instructions on the homepage or if you would like to arrange a demonstration please see the [[Team]] page and get in touch.
 
-**What sort of things can I do with Outpost Platform?**
+**What sort of things can I do with Outpost Platform?**  
 We have created a page specifically to keep track of all the ideas we have had for the Outpost Platform; [[What can you do with the Outpost platform]]. Since the data is kept in one place you can send it anywhere! To give a few examples:
 
 - A single service directory or multiple service directories with different topics
@@ -59,22 +59,22 @@ We have created a page specifically to keep track of all the ideas we have had f
 - Augmented reality
 - Your not limited to user facing applications you can also create admin applications to better visualise your data or produce reports.
 
-**I'm interested in using Outpost in my organisation but I would like to speak to someone first, who can I speak to?**
+**I'm interested in using Outpost in my organisation but I would like to speak to someone first, who can I speak to?**  
 There is a [discussion](https://github.com/wearefuturegov/outpost/discussions) board on the Outpost respository where you can ask any questions you might have, or if you prefer to speak to someone involved in the project please see the [[Team]].
 
-**How compliant with Open Referral UK are you?**
+**How compliant with Open Referral UK are you?**  
 Take a look at the [[Open referral UK]] section for more information on Open Referral Compliancy.
 
-**What are the costs involved?**
+**What are the costs involved?**  
 Initial costs will be low but these will grow depending on how many users, applications within the Outpost Platform and your technical architecture. You can read more about [[costs]] here.
 
-**How secure is the Outpost Platform?**
+**How secure is the Outpost Platform?**  
 Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[security here|security]].
 
-**How easy is it to switch to Outpost?**
+**How easy is it to switch to Outpost?**  
 We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our guide to data migration [[Things to think about]] to be as helpful as possible.
 
-**How can I keep up to date with development?**
+**How can I keep up to date with development?**  
 You can keep up to date with the current progress through the [Outpost repository](https://github.com/wearefuturegov/outpost/).
 Every sprint, the Outpost team write up a short sprintnote detailing what we have been up to in that sprint. It's part of our plan to work in the open to and it helps keep everyone informed about progress and what we're learning as we go.
 You can see our sprintnotes here: [[Sprintnotes]]
