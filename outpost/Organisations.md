@@ -1,6 +1,5 @@
 ![[outpost-organisations.png]]
 
-
 In Outpost every user belongs to an organisation. This makes things simpler!
 
 - A user can belong to one organisation only
@@ -10,8 +9,7 @@ In Outpost every user belongs to an organisation. This makes things simpler!
 
 Each user in the organisation will have their own username and password.
 
-- Users will need to be added to an organisation by an [[User roles|administrator]]
-- Organsation name is optional, if its not applicable the user can choose to skip the name and it will become known as `Unnamed <organisation_id>`  in Outpost. 
-
+- Users will need to be added to an organisation by an administrator. See [[User roles]]
+- Organsation name is optional, if its not applicable the user can choose to skip the name and it will become known as `Unnamed <organisation_id>` in Outpost.
 
 ![[organisation-name.png]]

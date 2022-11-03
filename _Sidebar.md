@@ -1,8 +1,8 @@
-
 **Outpost Platform**
+
 - [[Home]]
-- [[Background-information|Background information]] 
-- [[Press and media]] 
+- [[Background information]]
+- [[Press and media]]
 - [[Team]]
 - [[Sprintnotes]]
 - [[What can you do with the Outpost platform]]
@@ -19,20 +19,22 @@
 - [[Outpost tools]]
 
 **Outpost Contents**
+
 - [[Outpost]]
-- [[Outpost-API-service]]
+- [[Outpost API service]]
 - [[Scout]]
 - [[Ofsted feed client]]
 - [[Find-a-childminder]]
 
 **Outpost**
+
 - [[Custom fields]]
 - [[Importing data]]
 - [[Locations]]
 - [[Organisations]]
 - [[Outpost oAuth]]
 - [[Taxonomies]]
-- [[Teams-and-Directories]]
+- [[Teams and directories]]
 - [[User roles]]
 - [[Users]]
 - [[Activity]]
@@ -42,8 +44,9 @@
 - [[Services]]
 
 **Developers**
+
 - [[Outpost platform architecture]]
-- [[Getting-started]]
+- [[Getting started]]
 - [[Configure ActiveStorage]]
 - [[Emails]]
 - [[Troubleshooting]]
@@ -56,10 +59,3 @@
 - [[Administrative tasks]]
 - [[OAuth provider]]
 - [[Seeding the data]]
-
-
-
-
-
-
-

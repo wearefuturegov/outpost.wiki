@@ -3,7 +3,7 @@
 ![examples](https://user-images.githubusercontent.com/649148/189694507-6bb76f74-7f28-4c4f-b7ee-5d9362da0d8c.jpg)
 
 
-You can read more about the background of outpost in the [[Background-information]] section.
+You can read more about the background of outpost in the [[Background information]] section.
 
 Outpost is a service management system ([repo](https://github.com/wearefuturegov/outpost))
 

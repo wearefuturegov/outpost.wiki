@@ -1,20 +1,16 @@
-
 ![Outpost Platform](outpost-platform.png)
 
+## What is the Outpost Platform\*?
 
-
-## What is the Outpost Platform*?
-
-The Outpost Platform* referrs to the suite of applications, tools and resources that make new kinds of service 'directories' possible. Its *free, open source and community driven*.
+The Outpost Platform* referrs to the suite of applications, tools and resources that make new kinds of service 'directories' possible. Its *free, open source and community driven\*.
 
 Currently the platform contains:
 
 - [[Outpost]] - a service management system ([repo](https://github.com/wearefuturegov/outpost))
-- [[Outpost-API-service]] - a publicly accessible API using the [Open Referral UK standard](https://openreferraluk.org/) ([repo](https://github.com/wearefuturegov/outpost-api-service))
+- [[Outpost API service]] - a publicly accessible API using the [Open Referral UK standard](https://openreferraluk.org/) ([repo](https://github.com/wearefuturegov/outpost-api-service))
 - [[Scout]] - a quick start service directory to get you up and going quickly ([repo](https://github.com/wearefuturegov/scout-x))
 - [[Ofsted feed client]] - to enable Outpost services to sync with the Ofsted feed ([repo](https://github.com/wearefuturegov/ofsted-feed))
-- [[Find-a-childminder]] - [demonstration](https://find-a-childminder.netlify.app/) of the sorts of targeted sites that can be created using the Outpost Platform ([repo](https://github.com/wearefuturegov/find-a-childminder)) 
-
+- [[Find-a-childminder]] - [demonstration](https://find-a-childminder.netlify.app/) of the sorts of targeted sites that can be created using the Outpost Platform ([repo](https://github.com/wearefuturegov/find-a-childminder))
 
 ## Why use the Outpost Platform?
 
@@ -27,7 +23,6 @@ Currently the platform contains:
 - New features are shared across adopters of the platform for the benefit of everyone
 - Part of a community with a common goal
 - Provide data to people who may have been grouped under the wrong categories in the past
-
 
 ## How to use this wiki
 
@@ -43,8 +38,7 @@ Go here to find out about current members of the Outpost Platform Family and whe
 This section covers Outpost, the service management system. It acts as a user guide to using Outpost.
 
 **Developers**
-Technical information around the code and deployment guides. 
-
+Technical information around the code and deployment guides.
 
 ## FAQ
 
@@ -52,11 +46,10 @@ Technical information around the code and deployment guides.
 You have an entire section dedicated to development. We would also recommend reading the **concepts** section as well as the **outpost** sections as well as they contain some things that may not be covered on the technical side,
 
 **Is there a demo?**
-We hope to produce a series of video tours but You're welcome to try out the applications yourself using the instructions on the homepage or if you would like to arrange a demonstration please see the [[Team|team page]] and get in touch.
-
+We hope to produce a series of video tours but You're welcome to try out the applications yourself using the instructions on the homepage or if you would like to arrange a demonstration please see the [[Team]] page and get in touch.
 
 **What sort of things can I do with Outpost Platform?**
-We have created a page specifically to keep track of [[What can you do with the Outpost platform|all the ideas we have had for the Outpost Platform]]. Since the data is kept in one place you can send it anywhere! To give a few examples:
+We have created a page specifically to keep track of all the ideas we have had for the Outpost Platform; [[What can you do with the Outpost platform]]. Since the data is kept in one place you can send it anywhere! To give a few examples:
 
 - A single service directory or multiple service directories with different topics
 - Integrate with call centre software, point of sale systems
@@ -66,7 +59,6 @@ We have created a page specifically to keep track of [[What can you do with the 
 - Augmented reality
 - Your not limited to user facing applications you can also create admin applications to better visualise your data or produce reports.
 
-
 **I'm interested in using Outpost in my organisation but I would like to speak to someone first, who can I speak to?**
 There is a [discussion](https://github.com/wearefuturegov/outpost/discussions) board on the Outpost respository where you can ask any questions you might have, or if you prefer to speak to someone involved in the project please see the [[Team]].
 
@@ -74,27 +66,19 @@ There is a [discussion](https://github.com/wearefuturegov/outpost/discussions) b
 Take a look at the [[Open referral UK]] section for more information on Open Referral Compliancy.
 
 **What are the costs involved?**
-Initial costs will be low but these will grow depending on how many users, applications within the Outpost Platform and your technical architecture. You can read more about [[costs|costs here]]. 
+Initial costs will be low but these will grow depending on how many users, applications within the Outpost Platform and your technical architecture. You can read more about [[costs]] here.
 
 **How secure is the Outpost Platform?**
-Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[security|security here]].
+Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[security here|security]].
 
 **How easy is it to switch to Outpost?**
-We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our [[Things to think about|guide to data migration]] to be as helpful as possible. 
+We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our [[Things to think about|guide to data migration]] to be as helpful as possible.
 
 **How can I keep up to date with development?**
-You can keep up to date with the current progress through the [Outpost repository](https://github.com/wearefuturegov/outpost/). 
+You can keep up to date with the current progress through the [Outpost repository](https://github.com/wearefuturegov/outpost/).
 Every sprint, the Outpost team write up a short sprintnote detailing what we have been up to in that sprint. It's part of our plan to work in the open to and it helps keep everyone informed about progress and what we're learning as we go.
-[[Sprintnotes|You can see our sprintnotes here]]
-
-
-
-[[Scout|test]]
-[[test2|Scout]]
-
+You can see our sprintnotes here: [[Sprintnotes]]
 
 ![[flier.png]]
 
-
-
-\* Outpost itself is an application, the Outpost platform referrs to everything making up the entire eco-system. The wider name needs [suggestions](https://github.com/wearefuturegov/outpost/discussions)! 
+\* Outpost itself is an application, the Outpost platform referrs to everything making up the entire eco-system. The wider name needs [suggestions](https://github.com/wearefuturegov/outpost/discussions)!

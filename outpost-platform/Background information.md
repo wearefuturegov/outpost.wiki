@@ -106,7 +106,7 @@ The more people get involved, the more we can [build a community](https://github
     
 	While the original Outpost project was underway with Buckinghamshire, FutureGov had developed another two directories with different teams within Buckinghamshire. One was known as the coronavirus directory and another was the Buckinghamshire Online Directory. 
     
-    We were asked to add the second team onto Outpost and as such came up with the [[Teams-and-Directories|teams and directories concept]]
+    We were asked to add the second team onto Outpost and as such came up with the [[Teams and directories|teams and directories concept]]
     
 - **2022 July- TPXImpact begin work to make the Outpost platform more reusable. Working with Royal Borough of Greenwich and DLUHC** 
     

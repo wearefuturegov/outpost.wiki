@@ -1,4 +1,4 @@
-One of the goals of Outpost is to decouple the data. You can read more about the origin of the problems we're trying to solve in the [[Background-information]] page. 
+One of the goals of Outpost is to decouple the data. You can read more about the origin of the problems we're trying to solve in the [[Background information]] page. 
 
 One Outpost installation can power unlimited directories on any topic or theme. Simply by changing the parameters sent to the Outpost API we can create a directory of services purely run by people called "Joe". 
 
