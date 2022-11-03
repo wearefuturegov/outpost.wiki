@@ -1,2 +1,1 @@
-![[custom-fields.png]]
-
+![custom-fields.png](../assets/custom-fields.png)

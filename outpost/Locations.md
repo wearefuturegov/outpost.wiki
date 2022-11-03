@@ -1,1 +1,1 @@
-![[locations.png]]
+![locations.png](../assets/locations.png)
