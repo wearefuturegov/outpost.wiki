@@ -1,4 +1,5 @@
-![Outpost Platform](outpost-platform.png)
+![Outpost Platform](assets/outpost-platform.png)
+
 
 ## What is the Outpost Platform\*?
 
@@ -72,13 +73,13 @@ Initial costs will be low but these will grow depending on how many users, appli
 Outpost is written using [Ruby on Rails](https://rubyonrails.org/) a popular and widely used framework. You can read more about [[security here|security]].
 
 **How easy is it to switch to Outpost?**
-We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our [[Things to think about|guide to data migration]] to be as helpful as possible.
+We have documentation available [[Importing data]]. We highly recommend using this opportunity to evaluate your data, we hope to expand our guide to data migration [[Things to think about]] to be as helpful as possible.
 
 **How can I keep up to date with development?**
 You can keep up to date with the current progress through the [Outpost repository](https://github.com/wearefuturegov/outpost/).
 Every sprint, the Outpost team write up a short sprintnote detailing what we have been up to in that sprint. It's part of our plan to work in the open to and it helps keep everyone informed about progress and what we're learning as we go.
 You can see our sprintnotes here: [[Sprintnotes]]
 
-![[flier.png]]
+![flier.png](assets/flier.png)
 
 \* Outpost itself is an application, the Outpost platform referrs to everything making up the entire eco-system. The wider name needs [suggestions](https://github.com/wearefuturegov/outpost/discussions)!
