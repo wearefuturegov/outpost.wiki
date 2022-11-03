@@ -4,4 +4,4 @@ A typical ‘Outpost’ install consists of [outpost](https://github.com/wearefu
 
 Optional applications exist which allow you to display or add to the data kept in outpost, "scouts".
 
-![image](../assets/outpost-architecture.png)
+![image](assets//outpost-architecture.png)

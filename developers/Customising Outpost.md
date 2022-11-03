@@ -4,4 +4,4 @@ See [[Environmental variables]]
 
 `FEEDBACK_FORM_URL`
 
-![outpost-feedback-banner.png](../assets/outpost-feedback-banner.png)
+![outpost-feedback-banner.png](assets//outpost-feedback-banner.png)
