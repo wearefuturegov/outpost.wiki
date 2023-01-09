@@ -1,3 +1,8 @@
+
+View the new documentation [here](https://outpost-platform.wearefuturegov.com/)!
+
+
+
 ![Outpost Platform](assets/outpost-platform.png)
 
 ## What is the Outpost Platform\*?
